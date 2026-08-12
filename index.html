@@ -1,0 +1,2085 @@
+<!DOCTYPE html>
+<html lang="es" prefix="og: http://ogp.me/ns#">
+<head>
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- Primary Meta Tags -->
+    <title data-i18n="meta.title">Refactorii | Ai First development</title>
+    <meta name="title" content="Refactorii P2L | Mapas de escritorio con Waze" data-i18n="meta.title">
+    <meta name="description" content="Dashboard con mapas Waze integrados para operación en escritorio. Movilidad y logística con navegación en tiempo real." data-i18n="meta.description">
+    <meta name="keywords" content="IDE programación online, Intelli Sandbox, programación asistida inteligencia artificial, IDE interactivo web, editor código online IA, sandbox programación inteligente, entorno desarrollo IA, código asistido inteligencia artificial, programación práctica online, IDE web con tutorías IA, ejercicios coding interactivos, plataforma programación IA, JavaScript IDE IA, ejercicios JavaScript interactivos, Python IDE online, ejercicios Python con IA, React IDE interactivo, React programación asistida IA, Java IDE online, ejercicios Java con IA, programación Java asistida IA, PHP IDE interactivo, ejercicios PHP online, PHP programación con IA, Spring Boot IDE, Spring Boot tutorías IA, ejercicios Spring Boot interactivos, Laravel IDE online, Laravel ejercicios con IA, Laravel programación asistida IA, fullstack IDE online, backend IDE con IA, frontend IDE interactivo, desarrollo web IDE IA, frameworks programación IA">
+    <meta name="author" content="Refactorii">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://www.refactorii.com/">
+    
+    <!-- SOCIAL_PREVIEW_START active=waze -->
+    <!--
+      Vista previa WhatsApp / redes: preset "waze".
+      Para cambiar www.refactorii.com edita "active" en scripts/social-preview-presets.json
+      y ejecuta: node scripts/sync-social-preview.mjs
+      Limpia caché: https://developers.facebook.com/tools/debug/
+      Links con preview propio: https://www.refactorii.com/share/waze.html (etc.)
+    -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.refactorii.com/">
+    <meta property="og:title" content="Refactorii | Ai First development">
+    <meta property="og:description" content="Dashboard con mapas Waze integrados para operación en escritorio. Movilidad y logística con navegación en tiempo real.">
+    <meta property="og:image" content="https://www.refactorii.com/og-preview-waze.png">
+    <meta property="og:image:secure_url" content="https://www.refactorii.com/og-preview-waze.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Mapas de escritorio con Waze — Refactorii P2L">
+    <meta property="og:site_name" content="Refactorii">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://www.refactorii.com/">
+    <meta name="twitter:title" content="Refactorii P2L | Mapas de escritorio con Waze">
+    <meta name="twitter:description" content="Dashboard con mapas Waze integrados para operación en escritorio. Movilidad y logística con navegación en tiempo real.">
+    <meta name="twitter:image" content="https://www.refactorii.com/og-preview-waze.png">
+    <meta name="twitter:image:alt" content="Mapas de escritorio con Waze — Refactorii P2L">
+<!-- SOCIAL_PREVIEW_END -->
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="google-site-verification" content="your-google-verification-code">
+    <meta name="msvalidate.01" content="your-bing-verification-code">
+    <meta name="theme-color" content="#000000">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" href="/logo-p2l.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com">
+    
+    <!-- CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="styles/main.css" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Refactorii",
+  "url": "https://www.refactorii.com",
+  "logo": "https://www.refactorii.com/logo.png"
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Refactorii",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Web",
+  "url": "https://www.refactorii.com",
+  "description": "AI-powered interactive IDE that generates personalized programming learning paths with real-time coding practice.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "Refactorii"
+  }
+}
+</script>
+
+    
+    <!-- Styles for Application Selector Section -->
+    <style>
+        :root {
+            --rf-black: #000000;
+            --rf-ink: #0a0a0a;
+            --rf-teal: #13d9a9;
+            --rf-teal-dim: #0a9e7a;
+            --rf-gray: #b0b0b0;
+            --rf-muted: #666666;
+            --rf-line: rgba(255, 255, 255, 0.18);
+            --rf-glow: 0 0 18px rgba(19, 217, 169, 0.55);
+            --rf-font: "Space Grotesk", "Segoe UI", sans-serif;
+        }
+
+        /* —— Intro de marca (PC cine / móvil vertical) —— */
+        body.has-brand-intro {
+            overflow: hidden;
+        }
+        .brand-intro {
+            position: fixed;
+            inset: 0;
+            z-index: 100000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--rf-black);
+            transition: opacity 0.55s ease, visibility 0.55s ease;
+        }
+        .brand-intro.is-done {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+        .brand-intro__video {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: var(--rf-black);
+        }
+        @media (min-width: 769px) {
+            .brand-intro__video {
+                object-fit: cover;
+            }
+        }
+        .brand-intro__actions {
+            position: absolute;
+            right: 16px;
+            bottom: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            z-index: 2;
+        }
+        .brand-intro__btn {
+            appearance: none;
+            border: 1px solid var(--rf-line);
+            border-radius: 999px;
+            padding: 10px 16px;
+            font: 600 0.78rem/1.2 var(--rf-font);
+            letter-spacing: 0.04em;
+            color: #fff;
+            background: rgba(0, 0, 0, 0.72);
+            cursor: pointer;
+            box-shadow: none;
+        }
+        .brand-intro__btn--ghost {
+            color: #fff;
+            background: rgba(0, 0, 0, 0.55);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+        }
+        .brand-intro__btn:hover {
+            border-color: var(--rf-teal);
+            color: var(--rf-teal);
+            text-shadow: var(--rf-glow);
+        }
+        .brand-intro__btn[hidden] {
+            display: none !important;
+        }
+
+        /* Página: continuidad visual con la intro */
+        body {
+            font-family: var(--rf-font);
+            background: var(--rf-black);
+            color: var(--rf-gray);
+        }
+
+        .header,
+        .navbar {
+            background: rgba(0, 0, 0, 0.88) !important;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+            box-shadow: none !important;
+            backdrop-filter: blur(10px);
+        }
+
+        .navbar .nav-link,
+        .header .nav-link {
+            color: var(--rf-gray) !important;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+        }
+
+        .navbar .nav-link:hover,
+        .header .nav-link:hover {
+            color: var(--rf-teal) !important;
+            text-shadow: var(--rf-glow);
+        }
+
+        .lang-btn {
+            background: transparent !important;
+            border: 1px solid var(--rf-line) !important;
+            color: var(--rf-muted) !important;
+            border-radius: 999px !important;
+            font-family: var(--rf-font) !important;
+            letter-spacing: 0.06em;
+        }
+
+        .lang-btn.active,
+        .lang-btn:hover {
+            color: var(--rf-teal) !important;
+            border-color: rgba(19, 217, 169, 0.55) !important;
+            box-shadow: var(--rf-glow);
+        }
+
+        .logout-btn {
+            background: transparent !important;
+            border: 1px solid var(--rf-line) !important;
+            color: var(--rf-gray) !important;
+            border-radius: 999px !important;
+            font-family: var(--rf-font) !important;
+        }
+
+        .logout-btn:hover {
+            color: var(--rf-teal) !important;
+            border-color: var(--rf-teal) !important;
+        }
+
+        .nav-toggle .hamburger,
+        .nav-toggle .hamburger::before,
+        .nav-toggle .hamburger::after {
+            background: var(--rf-teal) !important;
+            box-shadow: 0 0 8px rgba(19, 217, 169, 0.45);
+        }
+
+        .nav-menu.active,
+        .nav-menu.open {
+            background: rgba(0, 0, 0, 0.96) !important;
+            border-color: rgba(255, 255, 255, 0.08) !important;
+        }
+
+        /* Logo circular P2L en navbar */
+        .p2l-nav-logo {
+            display: inline-flex;
+            align-items: center;
+            text-decoration: none;
+            gap: 0;
+        }
+
+        .p2l-nav-logo__ring {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: #0a0a0a;
+            box-shadow: 0 0 0 1px rgba(19, 217, 169, 0.35), var(--rf-glow);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            border: 1px solid rgba(19, 217, 169, 0.45);
+        }
+
+        .p2l-nav-logo__img {
+            width: 44px;
+            height: 44px;
+            object-fit: contain;
+            display: block;
+            filter: brightness(1.05);
+        }
+
+        .app-selector-section {
+            background:
+                radial-gradient(ellipse 70% 55% at 50% 38%, rgba(19, 217, 169, 0.14) 0%, transparent 62%),
+                radial-gradient(ellipse 90% 70% at 50% 100%, rgba(19, 217, 169, 0.05) 0%, transparent 55%),
+                var(--rf-black);
+            padding: 36px 20px 64px;
+            text-align: center;
+            min-height: min(100vh, 900px);
+        }
+
+        .p2l-hero-brand {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 14px;
+            margin: 4px auto 24px;
+            max-width: 1100px;
+            width: 100%;
+        }
+
+        .nav-container {
+            display: flex !important;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            gap: 12px;
+        }
+
+        .nav-toggle,
+        .nav-menu {
+            display: none !important;
+        }
+
+        .p2l-hero-slider {
+            width: min(1180px, calc(100% - 32px));
+            margin: 40px auto 8px;
+            position: relative;
+        }
+
+        .p2l-hero-slider__viewport {
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+            border-radius: 0;
+            box-shadow: none;
+            scrollbar-width: none;
+            background: transparent;
+            touch-action: pan-y;
+            border: 0;
+        }
+
+        .p2l-hero-slider__viewport::-webkit-scrollbar {
+            display: none;
+        }
+
+        .p2l-hero-slider__track {
+            display: flex;
+        }
+
+        .p2l-hero-slide {
+            flex: 0 0 100%;
+            width: 100%;
+            scroll-snap-align: start;
+            min-height: clamp(220px, 48vw, 320px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 18px;
+            padding: clamp(28px, 5vw, 48px) clamp(16px, 4vw, 28px);
+            background: transparent;
+            text-decoration: none;
+            color: var(--rf-gray);
+            box-sizing: border-box;
+            transition: color 0.2s ease, text-shadow 0.2s ease;
+            overflow: visible;
+        }
+
+        .p2l-hero-slide:hover,
+        .p2l-hero-slide:focus-visible {
+            color: var(--rf-teal);
+            outline: none;
+        }
+
+        .p2l-hero-slide:hover .p2l-hero-slide__label,
+        .p2l-hero-slide:focus-visible .p2l-hero-slide__label {
+            color: var(--rf-teal);
+            text-shadow: 0 0 10px rgba(19, 217, 169, 0.75), 0 0 24px rgba(19, 217, 169, 0.4);
+        }
+
+        .p2l-hero-slide:hover .p2l-hero-slide__icon,
+        .p2l-hero-slide:focus-visible .p2l-hero-slide__icon,
+        .p2l-hero-slide:hover .p2l-hero-slide__img,
+        .p2l-hero-slide:focus-visible .p2l-hero-slide__img {
+            filter: drop-shadow(0 0 16px rgba(19, 217, 169, 0.85));
+        }
+
+        .p2l-hero-slide:hover .p2l-hero-slide__img--brand,
+        .p2l-hero-slide:focus-visible .p2l-hero-slide__img--brand,
+        .p2l-hero-slide:hover .p2l-hero-slide__img--neon,
+        .p2l-hero-slide:focus-visible .p2l-hero-slide__img--neon {
+            filter: drop-shadow(0 0 18px rgba(19, 217, 169, 0.9));
+        }
+
+        .p2l-hero-slide__visual {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: clamp(72px, 20vw, 96px);
+            overflow: visible;
+            padding: 6px 0 10px;
+        }
+
+        .p2l-hero-slide__icon {
+            font-size: clamp(2.6rem, 11vw, 3.75rem);
+            line-height: 1;
+            color: var(--rf-teal);
+            filter: drop-shadow(0 0 14px rgba(19, 217, 169, 0.7));
+        }
+
+        .p2l-hero-slide__yc {
+            display: inline-flex;
+            width: clamp(48px, 14vw, 68px);
+            height: clamp(52px, 15vw, 74px);
+            filter: drop-shadow(0 0 14px rgba(19, 217, 169, 0.7));
+        }
+        .p2l-hero-slide__yc svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+        .p2l-hero-slide__yc svg g {
+            stroke: var(--rf-teal) !important;
+        }
+
+        .p2l-hero-slide__img {
+            width: clamp(56px, 16vw, 88px);
+            height: clamp(56px, 16vw, 88px);
+            object-fit: contain;
+            display: block;
+            filter: drop-shadow(0 0 14px rgba(19, 217, 169, 0.7));
+        }
+
+        .p2l-hero-slide__waze {
+            width: clamp(72px, 18vw, 104px);
+            height: clamp(72px, 18vw, 104px);
+            display: block;
+            overflow: visible;
+            filter: drop-shadow(0 0 14px rgba(19, 217, 169, 0.8));
+        }
+
+        .p2l-hero-slide:hover .p2l-hero-slide__waze,
+        .p2l-hero-slide:focus-visible .p2l-hero-slide__waze {
+            filter: drop-shadow(0 0 18px rgba(19, 217, 169, 0.95));
+        }
+
+        .p2l-hero-slide__img--neon {
+            filter: drop-shadow(0 0 14px rgba(19, 217, 169, 0.75));
+            background: transparent;
+        }
+
+        .p2l-hero-slide__img--waze {
+            width: clamp(72px, 18vw, 104px);
+            height: clamp(72px, 18vw, 104px);
+            padding: 4px;
+            box-sizing: content-box;
+            object-fit: contain;
+        }
+
+        .p2l-hero-slide__img--brand {
+            filter:
+                brightness(0) saturate(100%)
+                invert(72%) sepia(72%) saturate(520%) hue-rotate(115deg) brightness(1.05)
+                drop-shadow(0 0 14px rgba(19, 217, 169, 0.7));
+        }
+
+        .p2l-hero-slide__label {
+            font-size: clamp(0.95rem, 2.2vw, 1.35rem);
+            font-weight: 700;
+            text-align: center;
+            line-height: 1.35;
+            max-width: none;
+            width: 100%;
+            padding: 0 12px;
+            box-sizing: border-box;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--rf-teal);
+            text-shadow: 0 0 10px rgba(19, 217, 169, 0.65), 0 0 22px rgba(19, 217, 169, 0.35);
+            white-space: nowrap;
+        }
+
+        .p2l-hero-slide--dual {
+            cursor: default;
+        }
+
+        .p2l-hero-slide__label--dual {
+            display: inline-flex;
+            flex-wrap: nowrap;
+            justify-content: center;
+            align-items: center;
+            gap: 0.45em;
+            white-space: nowrap;
+        }
+
+        .p2l-hero-slide__label--dual a {
+            color: inherit;
+            text-decoration: none;
+            text-shadow: inherit;
+            white-space: nowrap;
+        }
+
+        .p2l-hero-slide__label--dual a:hover,
+        .p2l-hero-slide__label--dual a:focus-visible {
+            text-decoration: underline;
+            text-underline-offset: 5px;
+            outline: none;
+        }
+
+        .p2l-hero-slide__sep {
+            opacity: 0.75;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        @media (min-width: 769px) {
+            .p2l-hero-slide__label {
+                white-space: nowrap;
+                overflow: visible;
+            }
+        }
+
+        .p2l-hero-slide--intro {
+            cursor: default;
+            gap: 16px;
+            padding: 40px 24px 48px;
+            background: transparent;
+        }
+
+        .p2l-hero-slide__intro-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: clamp(52px, 14vw, 64px);
+            height: clamp(52px, 14vw, 64px);
+            border-radius: 50%;
+            background: transparent;
+            border: 1px solid rgba(19, 217, 169, 0.45);
+            box-shadow: var(--rf-glow);
+        }
+
+        .p2l-hero-slide__intro-badge img {
+            width: 70%;
+            height: 70%;
+            object-fit: contain;
+        }
+
+        .p2l-hero-slide__intro-title {
+            font-size: clamp(1.05rem, 3vw, 2.1rem);
+            font-weight: 700;
+            text-align: center;
+            line-height: 1.12;
+            color: var(--rf-teal);
+            max-width: 100%;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            white-space: nowrap;
+            text-shadow: 0 0 10px rgba(19, 217, 169, 0.7), 0 0 28px rgba(19, 217, 169, 0.35);
+        }
+
+        .p2l-hero-slide__intro-title::after {
+            content: "";
+            display: block;
+            width: 0;
+            height: 0;
+            margin: 18px auto 0;
+            border-left: 7px solid transparent;
+            border-right: 7px solid transparent;
+            border-top: 9px solid var(--rf-teal);
+            filter: drop-shadow(0 0 8px rgba(19, 217, 169, 0.7));
+        }
+
+        .p2l-hero-slide__intro-hint {
+            font-size: clamp(0.72rem, 2.6vw, 0.82rem);
+            font-weight: 400;
+            color: var(--rf-muted);
+            text-align: center;
+            letter-spacing: 0.14em;
+            text-transform: lowercase;
+        }
+
+        .p2l-hero-slider__controls {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 18px;
+            padding: 0 4px;
+        }
+
+        .p2l-hero-slider__btn {
+            flex-shrink: 0;
+            width: 36px;
+            height: 36px;
+            border-radius: 999px;
+            border: 1px solid var(--rf-line);
+            background: rgba(0, 0, 0, 0.55);
+            color: var(--rf-teal);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            box-shadow: none;
+        }
+
+        .p2l-hero-slider__btn:hover,
+        .p2l-hero-slider__btn:focus-visible {
+            border-color: var(--rf-teal);
+            background: rgba(19, 217, 169, 0.08);
+            outline: none;
+            box-shadow: var(--rf-glow);
+        }
+
+        .p2l-hero-slider__dots {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+            max-width: min(100%, 420px);
+        }
+
+        .p2l-hero-slider__dot {
+            width: 6px;
+            height: 6px;
+            padding: 0;
+            border: none;
+            border-radius: 999px;
+            background: #444;
+            cursor: pointer;
+        }
+
+        .p2l-hero-slider__dot.is-active {
+            background: var(--rf-teal);
+            width: 18px;
+            box-shadow: 0 0 10px rgba(19, 217, 169, 0.7);
+        }
+        
+        .app-selector-title {
+            color: #fff;
+            font-size: 2.2em;
+            font-weight: 700;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+        
+        .app-selector-subtitle {
+            color: var(--rf-muted);
+            font-size: 0.95em;
+            max-width: 900px;
+            margin: 0 auto 50px;
+            line-height: 1.6;
+            letter-spacing: 0.06em;
+            text-transform: lowercase;
+        }
+        
+        .app-options-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto 50px;
+        }
+        
+        .app-option-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 0;
+            padding: 30px;
+            box-shadow: none;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+            text-align: left;
+        }
+        
+        .app-option-card:hover {
+            transform: none;
+            border-color: rgba(19, 217, 169, 0.45);
+            box-shadow: var(--rf-glow);
+        }
+        
+        .app-option-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+            text-align: center;
+            color: var(--rf-teal);
+        }
+        
+        .app-option-title {
+            color: #fff;
+            font-size: 1.15em;
+            font-weight: 700;
+            margin-bottom: 12px;
+            text-align: center;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+        
+        .app-option-description {
+            color: var(--rf-muted);
+            font-size: 0.9em;
+            line-height: 1.6;
+            text-align: center;
+        }
+        
+        .app-selector-cta {
+            margin-top: 40px;
+        }
+        
+        .cta-text {
+            color: var(--rf-muted);
+            font-size: 0.95em;
+            margin-bottom: 20px;
+            font-weight: 400;
+            letter-spacing: 0.06em;
+            text-transform: lowercase;
+        }
+
+        .footer {
+            background: var(--rf-black) !important;
+            border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+            color: var(--rf-muted) !important;
+        }
+
+        .footer a {
+            color: var(--rf-gray) !important;
+        }
+
+        .footer a:hover {
+            color: var(--rf-teal) !important;
+        }
+
+        .footer-title {
+            color: #fff !important;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            font-size: 0.85rem !important;
+        }
+        
+        .google-signin-btn-link {
+            display: inline-block;
+            text-decoration: none;
+        }
+        
+        .g_id_signin_wrapper {
+            display: flex;
+            justify-content: center;
+        }
+        
+        .app-signin-btn {
+            margin: 0 auto;
+        }
+        
+        @media (max-width: 768px) {
+            .app-selector-section {
+                /* 1ª pantalla completa: negro + glow teal */
+                min-height: 100vh;
+                min-height: 100dvh;
+                height: 100vh;
+                height: 100dvh;
+                padding: 0;
+                display: flex;
+                flex-direction: column;
+                box-sizing: border-box;
+                overflow: hidden;
+            }
+
+            .app-selector-section > .container {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                padding: 72px 0 0;
+                max-width: 100%;
+                min-height: 0;
+                box-sizing: border-box;
+            }
+
+            .p2l-nav-logo__ring {
+                width: 44px;
+                height: 44px;
+            }
+
+            .p2l-nav-logo__img {
+                width: 38px;
+                height: 38px;
+            }
+
+            .p2l-hero-brand {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                gap: 10px;
+                margin: 0;
+                width: 100%;
+                min-height: 0;
+            }
+
+            .p2l-hero-slider {
+                width: calc(100% - 20px);
+                margin: 0 10px;
+                flex-shrink: 0;
+            }
+
+            .p2l-hero-slide__label {
+                white-space: normal;
+                max-width: 22ch;
+                font-size: clamp(0.9rem, 3.4vw, 1.1rem);
+                line-height: 1.3;
+            }
+
+            .p2l-hero-slide__label--dual {
+                flex-direction: column;
+                flex-wrap: wrap;
+                white-space: normal;
+                max-width: 22ch;
+                gap: 0.2em;
+            }
+
+            .p2l-hero-slide__label--dual .p2l-hero-slide__sep {
+                display: none;
+            }
+
+            .p2l-hero-slide__intro-title {
+                white-space: normal;
+                max-width: 18ch;
+                font-size: clamp(1.4rem, 6.2vw, 2.1rem);
+                letter-spacing: 0.03em;
+            }
+
+            .p2l-hero-slider__viewport {
+                border-radius: 10px;
+                box-shadow: none;
+            }
+
+            .p2l-hero-slide {
+                min-height: clamp(200px, 58vw, 260px);
+                padding: 22px 16px 26px;
+            }
+
+            .p2l-hero-slider__controls {
+                margin-top: 6px;
+            }
+
+            .p2l-hero-slider__btn {
+                width: 36px;
+                height: 36px;
+            }
+
+            .app-selector-title {
+                font-size: 1.6em;
+            }
+            
+            .app-selector-subtitle {
+                font-size: 1em;
+            }
+            
+            .app-options-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .app-option-card {
+                padding: 25px;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .app-selector-section > .container {
+                padding-top: 68px;
+            }
+
+            .p2l-hero-slider {
+                width: calc(100% - 16px);
+                margin: 0 8px;
+            }
+
+            .p2l-hero-slider__viewport {
+                border-radius: 8px;
+            }
+        }
+
+        .wa-float {
+            position: fixed;
+            right: max(18px, env(safe-area-inset-right, 18px));
+            bottom: max(18px, env(safe-area-inset-bottom, 18px));
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background: #25d366;
+            color: #fff;
+            text-decoration: none;
+            box-shadow: 0 6px 22px rgba(37, 211, 102, 0.45);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+        }
+
+        .wa-float:hover,
+        .wa-float:focus-visible {
+            transform: translateY(-3px) scale(1.04);
+            background: #20bd5a;
+            box-shadow: 0 10px 28px rgba(37, 211, 102, 0.55);
+            outline: none;
+        }
+
+        .wa-float__icon {
+            font-size: 1.85rem;
+            line-height: 1;
+        }
+
+        @media (max-width: 420px) {
+            .wa-float {
+                width: 52px;
+                height: 52px;
+                right: max(14px, env(safe-area-inset-right, 14px));
+                bottom: max(14px, env(safe-area-inset-bottom, 14px));
+            }
+
+            .wa-float__icon {
+                font-size: 1.65rem;
+            }
+        }
+    </style>
+    
+    <!-- Google Sign-In -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+
+    <link rel="alternate" hreflang="es" href="https://www.refactorii.com/refactorii_learning_map.html?lang=es">
+    <link rel="alternate" hreflang="en" href="https://www.refactorii.com/refactorii_learning_map.html?lang=en">
+
+<!-- Structured Data for Refactorii -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "Refactorii",
+  "url": "https://www.refactorii.com",
+  "logo": "https://www.refactorii.com/refactorii-hero-code.png",
+  "description": "Platform with an interactive IDE where students solve programming exercises assisted by AI. Intelli Sandbox generates personalized learning paths and provides an integrated development environment for real-time practice.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "ES"
+  },
+  "sameAs": [
+    "https://facebook.com/tu-pagina",
+    "https://twitter.com/tu-cuenta",
+    "https://linkedin.com/company/tu-empresa"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "AI-Powered Personalized Learning Paths",
+    "itemListElement": [
+
+ {
+  "@type": "Course",
+  "name": "JavaScript Personalized Learning Path",
+  "description": "Free course introducing JavaScript with AI-assisted exercises in an interactive IDE.",
+  "provider": {
+    "@type": "EducationalOrganization",
+    "name": "Refactorii",
+    "url": "https://www.refactorii.com"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.refactorii.com/refactorii_learning_map.html",
+    "description": "First JavaScript learning path with 10 free exercises",
+    "category": "Programaci�n"
+  },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "online",
+    "courseSchedule": {
+      "@type": "Schedule",
+      "repeatFrequency": "Daily",
+      "repeatCount": "365",
+      "description": "Self-paced learning with flexible schedule"
+    },
+    "instructor": {
+      "@type": "Person",
+      "name": "AI Tutor Intelli Sandbox",
+      "description": "AI system for programming assistance"
+    }
+  }
+},
+{
+  "@type": "Course",
+  "name": "Python Personalized Learning Path",
+  "description": "Free course introducing Python with AI-assisted exercises in an interactive IDE.",
+  "provider": {
+    "@type": "EducationalOrganization",
+    "name": "Refactorii",
+    "url": "https://www.refactorii.com"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.refactorii.com/refactorii_learning_map.html",
+    "description": "First Python learning path with 10 free exercises",
+    "category": "Programaci�n"
+  },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "online",
+    "courseSchedule": {
+      "@type": "Schedule",
+      "repeatFrequency": "Daily",
+      "repeatCount": "365",
+      "description": "Self-paced learning with flexible schedule"
+    },
+    "instructor": {
+      "@type": "Person",
+      "name": "AI Tutor Intelli Sandbox",
+      "description": "AI system for programming assistance"
+    }
+  }
+},
+{
+  "@type": "Course",
+  "name": "React Personalized Learning Path",
+  "description": "Free course introducing React with AI-assisted exercises in an interactive IDE.",
+  "provider": {
+    "@type": "EducationalOrganization",
+    "name": "Refactorii",
+    "url": "https://www.refactorii.com"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.refactorii.com/refactorii_learning_map.html",
+    "description": "First React learning path with 10 free exercises",
+    "category": "Programaci�n"
+  },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "online",
+    "courseSchedule": {
+      "@type": "Schedule",
+      "repeatFrequency": "Daily",
+      "repeatCount": "365",
+      "description": "Self-paced learning with flexible schedule"
+    },
+    "instructor": {
+      "@type": "Person",
+      "name": "AI Tutor Intelli Sandbox",
+      "description": "AI system for programming assistance"
+    }
+  }
+}      
+
+    ]
+  },
+  "hasPart": [
+    {
+      "@type": "WebApplication",
+      "name": "Refactorii Learning Path Generator",
+      "url": "https://www.refactorii.com/refactorii_learning_map.html",
+      "operatingSystem": "All",
+      "applicationCategory": "EducationApplication",
+      "browserRequirements": "Requires JavaScript and modern web browser",
+      "description": "Tool that generates personalized learning paths using AI based on your interests and skill level. Guides your coding journey with interactive exercises.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Exercise 1: For Loop",
+      "url": "https://wbsckt3.github.io/refactorii_ai_tutor/index.html?data=...",
+      "educationalUse": "hands-on coding",
+      "learningResourceType": "Programming Exercise"
+    }
+  ]
+}
+</script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3573324738855745" crossorigin="anonymous"></script>
+</head>
+<body class="has-brand-intro">
+  <h1>Refactorii | Ai First development</h1>
+
+    <!-- Intro de marca: cine (PC) / vertical (móvil) → luego entra a la página -->
+    <div id="brand-intro" class="brand-intro" role="dialog" aria-modal="true" aria-label="Presentación Refactorii">
+        <video id="brand-intro-video" class="brand-intro__video" playsinline webkit-playsinline preload="auto"></video>
+        <div class="brand-intro__actions">
+            <button type="button" class="brand-intro__btn" id="brand-intro-unmute" hidden>
+                Activar sonido
+            </button>
+            <button type="button" class="brand-intro__btn brand-intro__btn--ghost" id="brand-intro-skip">
+                Saltar intro
+            </button>
+        </div>
+    </div>
+
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link" data-i18n="accessibility.skip_to_content">Saltar al contenido principal</a>
+    
+    <!-- Header -->
+    <header class="header" role="banner">
+        <nav class="navbar" role="navigation" aria-label="Navegación principal">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <a href="/" class="logo p2l-nav-logo" aria-label="P2L - Inicio">
+                        <span class="p2l-nav-logo__ring">
+                            <img class="p2l-nav-logo__img" src="logo-p2l.png" alt="P2L" width="44" height="44" onerror="this.onerror=null;this.src='/p2l-tenant/logo-p2l.png';">
+                        </span>
+                    </a>
+                </div>
+                
+                <div class="nav-actions">
+                    <div class="language-switcher">
+                        <button id="lang-es" class="lang-btn active" aria-label="Español">ES</button>
+                        <button id="lang-en" class="lang-btn" aria-label="English">EN</button>
+                    </div>
+                    <div class="auth-container">
+                        <!-- Google Sign-In Button -->
+                        <div id="g_id_onload" data-client_id="980822676255-vntch0t28qbesul2bp5oc1galtoi8a97.apps.googleusercontent.com" data-callback="handleCredentialResponse" data-context="use" data-ux_mode="popup" data-auto_select="true" data-itp_support="true">
+                        </div>
+                        <div class="g_id_signin" data-type="standard" data-shape="rectangular" data-theme="outline" data-text="signin_with" data-size="medium" data-logo_alignment="left">
+                        </div>
+                        <div id="user-profile" class="user-profile hidden">
+                            <img id="user-avatar" class="user-avatar" src alt="User Avatar">
+                            <span id="user-name" class="user-name"></span>
+                            <button id="logout-btn" class="logout-btn" data-i18n="auth.logout">Cerrar Sesión</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sección principal P2L -->
+    <section class="app-selector-section" role="region" aria-labelledby="p2l-hero-heading">
+        <div class="container">
+            <div class="p2l-hero-brand">
+                <div class="p2l-hero-slider" id="p2l-hero-heading" aria-roledescription="carousel" aria-label="Productos y soluciones P2L">
+                    <div class="p2l-hero-slider__viewport" tabindex="0">
+                        <div class="p2l-hero-slider__track">
+                            <div class="p2l-hero-slide p2l-hero-slide--intro" aria-hidden="false">
+                                <h2 class="p2l-hero-slide__intro-title" data-i18n="hero.intro.title">¿Qué agente IA quieres lanzar hoy?</h2>
+                                <p class="p2l-hero-slide__intro-hint" data-i18n="hero.intro.hint">Desliza o espera: elige tu agente</p>
+                            </div>
+                            <a class="p2l-hero-slide" href="https://www.refactorii.com/p2l-tenant/?redirect=/simulacros" target="_blank" rel="noopener noreferrer">
+                                <span class="p2l-hero-slide__visual">
+                                    <i class="fa-solid fa-graduation-cap p2l-hero-slide__icon p2l-hero-slide__icon--grad" aria-hidden="true"></i>
+                                </span>
+                                <span class="p2l-hero-slide__label" data-i18n="hero.tagline.simulacros">Preuniversitarios | PreICFES digitales</span>
+                            </a>
+                            <a class="p2l-hero-slide" href="https://www.refactorii.com/p2l-tenant/?redirect=/rpa-dashboard" target="_blank" rel="noopener noreferrer">
+                                <span class="p2l-hero-slide__visual">
+                                    <i class="fa-solid fa-chart-line p2l-hero-slide__icon p2l-hero-slide__icon--rpa" aria-hidden="true"></i>
+                                </span>
+                                <span class="p2l-hero-slide__label" data-i18n="hero.tagline.rpa">Inteligencia comercial</span>
+                            </a>
+                            <div class="p2l-hero-slide p2l-hero-slide--dual">
+                                <span class="p2l-hero-slide__visual">
+                                    <i class="fa-solid fa-leaf p2l-hero-slide__icon" aria-hidden="true"></i>
+                                </span>
+                                <span class="p2l-hero-slide__label p2l-hero-slide__label--dual">
+                                    <a href="https://www.refactorii.com/p2l-tenant/login/prahna" target="_blank" rel="noopener noreferrer" data-i18n="hero.tagline.prahna_delivery">Domicilios</a>
+                                    <span class="p2l-hero-slide__sep" aria-hidden="true">|</span>
+                                    <a href="https://www.refactorii.com/p2l-tenant/login/prahna-dashboard" target="_blank" rel="noopener noreferrer" data-i18n="hero.tagline.restaurants">Restaurantes</a>
+                                </span>
+                            </div>
+                            <a class="p2l-hero-slide" href="https://www.refactorii.com/p2l-tenant/?redirect=/metro-rutas-bogota" target="_blank" rel="noopener noreferrer">
+                                <span class="p2l-hero-slide__visual">
+                                    <i class="fa-solid fa-train-subway p2l-hero-slide__icon" aria-hidden="true"></i>
+                                </span>
+                                <span class="p2l-hero-slide__label" data-i18n="hero.tagline.metro">Metro | Rutas Bogotá</span>
+                            </a>
+                            <div class="p2l-hero-slide p2l-hero-slide--dual">
+                                <span class="p2l-hero-slide__visual">
+                                    <i class="fa-solid fa-car p2l-hero-slide__icon" aria-hidden="true"></i>
+                                </span>
+                                <span class="p2l-hero-slide__label p2l-hero-slide__label--dual">
+                                    <a href="https://www.refactorii.com/p2l-tenant/?redirect=/unidades" target="_blank" rel="noopener noreferrer" data-i18n="hero.tagline.mobility">Movilidad</a>
+                                    <span class="p2l-hero-slide__sep" aria-hidden="true">|</span>
+                                    <a href="https://www.refactorii.com/p2l-tenant/?redirect=/dashboard" target="_blank" rel="noopener noreferrer" data-i18n="hero.tagline.dashboard">Dashboard empresas</a>
+                                </span>
+                            </div>
+                            <a class="p2l-hero-slide" href="https://wbsckt3.github.io/avlMonitor-wpf-wase-local-maps/" target="_blank" rel="noopener noreferrer">
+                                <span class="p2l-hero-slide__visual">
+                                    <i class="fa-brands fa-waze p2l-hero-slide__icon" aria-hidden="true"></i>
+                                </span>
+                                <span class="p2l-hero-slide__label" data-i18n="hero.tagline.wpf_waze">Mapas de escritorio | Waze</span>
+                            </a>
+                            <a class="p2l-hero-slide" href="https://www.refactorii.com/p2l-tenant/mobility-test-drive-conductor" target="_blank" rel="noopener noreferrer">
+                                <span class="p2l-hero-slide__visual">
+                                    <i class="fa-solid fa-car-side p2l-hero-slide__icon p2l-hero-slide__icon--conductor" aria-hidden="true"></i>
+                                </span>
+                                <span class="p2l-hero-slide__label" data-i18n="hero.tagline.test_drive">Mobility Test Drive | Conductor</span>
+                            </a>
+                            <a class="p2l-hero-slide" href="https://wbsckt3.github.io/tuk-tuk-mobility/" target="_blank" rel="noopener noreferrer">
+                                <span class="p2l-hero-slide__visual">
+                                    <img class="p2l-hero-slide__img p2l-hero-slide__img--neon" src="tuki-slide-icon.png?v=3" alt="Tuk-Tuk" width="88" height="88" loading="eager" decoding="async">
+                                </span>
+                                <span class="p2l-hero-slide__label">Tuk-Tuk | mototaxis en tu localidad</span>
+                            </a>
+                            <a class="p2l-hero-slide" href="https://www.refactorii.com/p2l-tenant/login/job-copilot-dashboard/es" target="_blank" rel="noopener noreferrer">
+                                <span class="p2l-hero-slide__visual">
+                                    <i class="fa-solid fa-briefcase p2l-hero-slide__icon" aria-hidden="true"></i>
+                                </span>
+                                <span class="p2l-hero-slide__label">Job Copilot | Latinoamerica</span>
+                            </a>
+                            <a class="p2l-hero-slide" href="https://www.refactorii.com/p2l-tenant/login/sabelotodo-junior" target="_blank" rel="noopener noreferrer">
+                                <span class="p2l-hero-slide__visual">
+                                    <i class="fa-solid fa-brain p2l-hero-slide__icon p2l-hero-slide__icon--sabelotodo" aria-hidden="true"></i>
+                                </span>
+                                <span class="p2l-hero-slide__label">Sabelotodo IA</span>
+                            </a>
+                            <a class="p2l-hero-slide" href="https://wbsckt3.github.io/docs-ghpages-vector-whiteLabel-n1n-CompanySeoCoverageDashboardView/" target="_blank" rel="noopener noreferrer">
+                                <span class="p2l-hero-slide__visual">
+                                    <span class="p2l-hero-slide__yc p2l-hero-slide__icon--seo" aria-hidden="true">
+                                        <svg viewbox="0 0 48 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <g stroke="#13d9a9" stroke-width="9" stroke-linecap="butt" stroke-linejoin="miter">
+                                                <path d="M24 6 V28"/>
+                                                <path d="M24 28 L8 48"/>
+                                                <path d="M24 28 L40 48"/>
+                                            </g>
+                                        </svg>
+                                    </span>
+                                </span>
+                                <span class="p2l-hero-slide__label">SEO | Content Coverage Engine</span>
+                            </a>
+                            <a class="p2l-hero-slide" href="https://wbsckt3.github.io/refactorii_ai_tutor/index_free.html?exercise=1&exercises_package=python_falsy_values" target="_blank" rel="noopener noreferrer">
+                                <span class="p2l-hero-slide__visual">
+                                    <i class="fa-solid fa-terminal p2l-hero-slide__icon p2l-hero-slide__icon--console" aria-hidden="true"></i>
+                                </span>
+                                <span class="p2l-hero-slide__label" data-i18n="hero.tagline.python_exercises">Ejercicios Python | en línea</span>
+                            </a>
+                            <a class="p2l-hero-slide" href="https://www.refactorii.com/p2l-tenant/simulacion" target="_blank" rel="noopener noreferrer">
+                                <span class="p2l-hero-slide__visual">
+                                    <i class="fa-solid fa-flask p2l-hero-slide__icon p2l-hero-slide__icon--istqb" aria-hidden="true"></i>
+                                </span>
+                                <span class="p2l-hero-slide__label" data-i18n="hero.tagline.software_testing">Automatización | pruebas de software</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="p2l-hero-slider__controls">
+                        <button type="button" class="p2l-hero-slider__btn p2l-hero-slider__btn--prev" aria-label="Anterior">
+                            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                        </button>
+                        <div class="p2l-hero-slider__dots" role="tablist" aria-label="Diapositivas"></div>
+                        <button type="button" class="p2l-hero-slider__btn p2l-hero-slider__btn--next" aria-label="Siguiente">
+                            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Login Google en hero: desactivado; el acceso principal es el clic en la imagen → /p2l-tenant/simulacros
+            <div class="hero-cta">
+                <div class="g_id_onload"
+                     data-client_id="980822676255-vntch0t28qbesul2bp5oc1galtoi8a97.apps.googleusercontent.com"
+                     data-callback="handleCredentialResponse"
+                     data-context="use"
+                     data-ux_mode="popup"
+                     data-auto_select="true"
+                     data-itp_support="true">
+                </div>
+                <div class="g_id_signin hero-signin"
+                     data-type="standard"
+                     data-shape="rectangular"
+                     data-theme="filled_blue"
+                     data-text="signin_with"
+                     data-size="large"
+                     data-logo_alignment="left">
+                </div>
+            </div>
+            -->
+        </div>
+    </section>
+    
+    <!-- P2L legacy: cards 2+, main y footer (reactivar luego) -->
+    <!--
+    <section class="app-options-section" style="background: #f8f9fa; padding: 60px 20px;">
+        <div class="container">
+            <div class="app-options-grid">
+                <div class="app-option-card">
+                    <div class="app-option-icon">📚</div>
+                    <h3 class="app-option-title" data-i18n="app_selector.options.learning_routes.title">Rutas de Aprendizaje con IA</h3>
+                    <p class="app-option-description" data-i18n="app_selector.options.learning_routes.description">
+                        Genera rutas de aprendizaje personalizadas con ejercicios interactivos adaptados a tu nivel y objetivos. Aprende programación de forma progresiva con asistencia de IA.
+                    </p>
+                    <hr style="border: none; border-top: 1px solid #e0e0e0; margin: 20px 0;">
+                    <h4 style="color: #667eea; font-size: 1.1em; font-weight: 600; margin-bottom: 10px; text-align: center;">Demo ruta de aprendizaje</h4>
+                    <p style="color: #666; font-size: 0.9em; line-height: 1.6; text-align: center; margin: 0;">
+                        Explora una ruta de aprendizaje de demostración para conocer cómo funciona nuestra plataforma antes de crear tu propia ruta personalizada.
+                    </p>
+                </div>
+                
+                <div class="app-option-card">
+                    <div class="app-option-icon">🧪</div>
+                    <h3 class="app-option-title" data-i18n="app_selector.options.test_automation.title">Automatización de Pruebas ISTQB</h3>
+                    <p class="app-option-description" data-i18n="app_selector.options.test_automation.description">
+                        Crea planes de automatización de pruebas siguiendo estándares ISTQB. Genera casos de prueba, scripts de automatización y documentación técnica completa.
+                    </p>
+                    <hr style="border: none; border-top: 1px solid #e0e0e0; margin: 20px 0;">
+                    <div style="background: #f0f9ff; border-left: 4px solid #10b981; padding: 15px; border-radius: 5px; margin-top: 15px;">
+                        <p style="margin: 0; color: #333; font-size: 0.95em; line-height: 1.6;">
+                            <strong style="color: #10b981;">🔧 Usamos Cypress</strong> para automatizar pruebas E2E de frontend, validación de APIs y backends, health checks de microservicios, integración frontend-backend, y verificación de conectividad de bases de datos mediante endpoints de salud. Generamos planes completos con código listo para implementar.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="app-option-card">
+                    <div class="app-option-icon">⚙️</div>
+                    <h3 class="app-option-title">Flujos Automatizados Empresariales</h3>
+                    <p class="app-option-description">
+                        Creamos flujos automatizados tipo n8n a la medida de las empresas. Integramos y automatizamos procesos con:
+                    </p>
+                    <div style="margin-top: 15px; padding-top: 15px; border-top: 1px solid #e0e0e0;">
+                        <div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;">
+                            <span style="background: #667eea; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 500;">Node.js</span>
+                            <span style="background: #667eea; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 500;">IA</span>
+                            <span style="background: #667eea; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 500;">Bases de Datos</span>
+                            <span style="background: #667eea; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 500;">WhatsApp</span>
+                            <span style="background: #667eea; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 500;">Socket.io</span>
+                            <span style="background: #667eea; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 500;">Correos</span>
+                            <span style="background: #667eea; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 500;">Excel</span>
+                            <span style="background: #667eea; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 500;">Google Drive</span>
+                            <span style="background: #667eea; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 500;">AWS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="app-selector-cta" style="text-align: center; margin-top: 50px;">
+                <p class="cta-text" style="color: #333; font-size: 1.1em; margin-bottom: 20px; font-weight: 500;" data-i18n="app_selector.cta_text">Inicia sesión con Google para acceder a todas las funcionalidades</p>
+                <a href="/planeador_de_automatizacion_ISTQB/dynamic-route-editor.html" class="google-signin-btn-link">
+                    <div class="g_id_signin_wrapper">
+                        <div class="g_id_onload"
+                             data-client_id="980822676255-vntch0t28qbesul2bp5oc1galtoi8a97.apps.googleusercontent.com"
+                             data-callback="handleCredentialResponse"
+                             data-context="use"
+                             data-ux_mode="popup"
+                             data-auto_select="true"
+                             data-itp_support="true">
+                        </div>
+                        <div class="g_id_signin app-signin-btn"
+                             data-type="standard"
+                             data-shape="rectangular"
+                             data-theme="filled_blue"
+                             data-text="signin_with"
+                             data-size="large"
+                             data-logo_alignment="left">
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -- >
+    <main id="main-content" role="main">
+        <!-- Hero Section -- >
+        <section class="hero" role="banner">
+            <div class="container">
+                <div class="hero-content">
+                     <h1 class="hero-title" data-i18n="hero.title">
+                        Rutas de Aprendizaje Personalizadas con IA
+                    </h1>
+                    <p class="hero-subtitle" data-i18n="hero.subtitle">
+                        Nuestra IA genera rutas de aprendizaje personalizadas basadas en tu nivel, objetivos y tiempo disponible. 
+                        Aprende JavaScript, Python, React, Vue.js, Java Spring Boot y más tecnologías de forma progresiva.
+                    </p>
+                    <div class="hero-cta">
+                        <div class="g_id_onload"
+                             data-client_id="980822676255-vntch0t28qbesul2bp5oc1galtoi8a97.apps.googleusercontent.com"
+                             data-callback="handleCredentialResponse"
+                             data-context="use"
+                             data-ux_mode="popup"
+                             data-auto_select="true"
+                             data-itp_support="true">
+                        </div>
+                        <div class="g_id_signin hero-signin"
+                             data-type="standard"
+                             data-shape="rectangular"
+                             data-theme="filled_blue"
+                             data-text="signin_with"
+                             data-size="large"
+                             data-logo_alignment="left">
+                        </div>
+                        <p class="signin-note" data-i18n="hero.signin_note">
+                            Inicia sesión con Google para acceder al generador de rutas de aprendizaje personalizado
+                        </p>
+                        <p class="free-trial-badge" data-i18n="hero.free_trial">
+                            🎉 Primera ruta de aprendizaje con 10 ejercicios gratis
+                        </p>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">50,000+</span>
+                            <span class="stat-label" data-i18n="hero.stats.students">Estudiantes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label" data-i18n="hero.stats.courses">Cursos</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">95%</span>
+                            <span class="stat-label" data-i18n="hero.stats.satisfaction">Satisfacción</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <img src="refactorii-hero-code.png" 
+                         alt="Refactorii - Ejemplo de código Java Spring Boot con ejercicios interactivos" 
+                         class="hero-platform-preview"
+                         loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Learning Path Preview Section -- >
+        <section id="ai-path-preview" class="ai-path-preview-section" role="region" aria-labelledby="ai-preview-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="ai-preview-heading" class="section-title" data-i18n="ai_preview.title">
+                        Cómo Funciona Nuestro Generador de Rutas de Aprendizaje con IA
+                    </h2>
+                    <p class="section-subtitle" data-i18n="ai_preview.subtitle">
+                        Una vez que inicies sesión, tendrás acceso a nuestro avanzado sistema de IA que crea rutas de aprendizaje personalizadas
+                    </p>
+                </header>
+                
+                <div class="ai-preview-content">
+                    <div class="preview-image">
+                        <img src="attached_assets/imagen_1750169164885.png" 
+                             alt="Refactorii AI Tutor Agent - Generador de Rutas de Aprendizaje" 
+                             class="responsive-image"
+                             data-i18n="ai_preview.image_alt">
+                    </div>
+                    
+                    <div class="preview-features">
+                        <div class="feature-grid">
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-brain" aria-hidden="true"></i>
+                                </div>
+                                <h3 data-i18n="ai_preview.features.personalized.title">Personalización Inteligente</h3>
+                                <p data-i18n="ai_preview.features.personalized.description">
+                                    Especifica qué quieres aprender, tu nivel actual, tus objetivos y tiempo disponible
+                                </p>
+                            </div>
+                            
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-route" aria-hidden="true"></i>
+                                </div>
+                                <h3 data-i18n="ai_preview.features.adaptive.title">Rutas Adaptativas</h3>
+                                <p data-i18n="ai_preview.features.adaptive.description">
+                                    Genera ejercicios progresivos y retos de programación adaptados a tu ritmo de aprendizaje
+                                </p>
+                            </div>
+                            
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-chart-line" aria-hidden="true"></i>
+                                </div>
+                                <h3 data-i18n="ai_preview.features.progress.title">Seguimiento de Progreso</h3>
+                                <p data-i18n="ai_preview.features.progress.description">
+                                    Monitorea tu avance y recibe recomendaciones para optimizar tu aprendizaje
+                                </p>
+                            </div>
+                            
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                                </div>
+                                <h3 data-i18n="ai_preview.features.calendar.title">Calendario Personalizado</h3>
+                                <p data-i18n="ai_preview.features.calendar.description">
+                                    Establece tus fechas objetivo y recibe un cronograma realista de estudio
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technologies Section -- >
+        <section id="technologies" class="technologies-section" role="region" aria-labelledby="technologies-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="technologies-heading" class="section-title" data-i18n="technologies.title">
+                        Tecnologías Disponibles
+                    </h2>
+                    <p class="section-subtitle" data-i18n="technologies.subtitle">
+                        Aprende a tu ritmo con rutas automatizadas personalizadas por IA para cada tecnología
+                    </p>
+                </header>
+                
+                <div class="technologies-grid">
+                    <div class="tech-card">
+                        <div class="tech-logo">
+                            <i class="fab fa-js-square" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="tech-name">JavaScript</h3>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-logo">
+                            <i class="fab fa-python" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="tech-name">Python</h3>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-logo">
+                            <i class="fab fa-react" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="tech-name">React</h3>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-logo">
+                            <i class="fab fa-vuejs" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="tech-name">Vue.js</h3>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-logo">
+                            <i class="fab fa-node-js" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="tech-name">Node.js</h3>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-logo">
+                            <i class="fab fa-java" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="tech-name">Java</h3>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-logo">
+                            <i class="fab fa-angular" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="tech-name">Angular</h3>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-logo">
+                            <i class="fas fa-leaf" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="tech-name">Spring Boot</h3>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-logo">
+                            <i class="fab fa-php" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="tech-name">PHP</h3>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-logo">
+                            <i class="fab fa-laravel" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="tech-name">Laravel</h3>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-logo">
+                            <i class="fas fa-database" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="tech-name">SQL</h3>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-logo">
+                            <i class="fab fa-docker" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="tech-name">Docker</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -- >
+        <section id="about" class="about-section" role="region" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 id="about-heading" class="section-title" data-i18n="about.title">
+                            ¿Por Qué Elegir Refactorii?
+                        </h2>
+                        <p class="about-description" data-i18n="about.description">
+                            Somos la primera plataforma que combina IA avanzada con aprendizaje personalizado. 
+                            Nuestro AI Tutor Intelli Sandbox crea rutas de aprendizaje únicas adaptadas a tu nivel, 
+                            objetivos y tiempo disponible, guiándote paso a paso en tu journey de programación.
+                        </p>
+                        
+                        <div class="features-grid">
+                            <div class="feature">
+                                <div class="feature-icon">
+                                    <i class="fas fa-robot" aria-hidden="true"></i>
+                                </div>
+                                <h3 class="feature-title" data-i18n="about.features.ai_tutor.title">
+                                    AI Tutor Intelli Sandbox
+                                </h3>
+                                <p class="feature-description" data-i18n="about.features.ai_tutor.description">
+                                    Aprende de desarrolladores senior con años de experiencia en empresas tecnológicas líderes.
+                                </p>
+                            </div>
+                            
+                            <div class="feature">
+                                <div class="feature-icon">
+                                    <i class="fas fa-route" aria-hidden="true"></i>
+                                </div>
+                                <h3 class="feature-title" data-i18n="about.features.personalized_paths.title">
+                                    Rutas Personalizadas
+                                </h3>
+                                <p class="feature-description" data-i18n="about.features.personalized_paths.description">
+                                    Cada ruta de aprendizaje es única, creada específicamente para tus objetivos y nivel actual.
+                                </p>
+                            </div>
+                            
+                            <div class="feature">
+                                <div class="feature-icon">
+                                    <i class="fas fa-clock" aria-hidden="true"></i>
+                                </div>
+                                <h3 class="feature-title" data-i18n="about.features.flexible_schedule.title">
+                                    A Tu Ritmo
+                                </h3>
+                                <p class="feature-description" data-i18n="about.features.flexible_schedule.description">
+                                    Aprende cuando quieras y al ritmo que prefieras con horarios completamente flexibles.
+                                </p>
+                            </div>
+                            
+                            <div class="feature">
+                                <div class="feature-icon">
+                                    <i class="fas fa-brain" aria-hidden="true"></i>
+                                </div>
+                                <h3 class="feature-title" data-i18n="about.features.intelligent_guidance.title">
+                                    Guía Inteligente
+                                </h3>
+                                <p class="feature-description" data-i18n="about.features.intelligent_guidance.description">
+                                    Nuestro agente de IA te guía paso a paso, adaptándose a tu progreso y estilo de aprendizaje.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -- >
+        <!--<section id="testimonials" class="testimonials-section" role="region" aria-labelledby="testimonials-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="testimonials-heading" class="section-title" data-i18n="testimonials.title">
+                        Lo Que Dicen Nuestros Estudiantes
+                    </h2>
+                    <p class="section-subtitle" data-i18n="testimonials.subtitle">
+                        Historias reales de éxito de nuestra comunidad de desarrolladores
+                    </p>
+                </header>
+                
+                <div class="testimonials-grid">
+                    <article class="testimonial-card" itemscope itemtype="https://schema.org/Review">
+                        <div itemprop="itemReviewed" itemscope itemtype="https://schema.org/Course">
+                            <meta itemprop="name" content="Ruta de Aprendizaje React Personalizada">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                            </div>
+                            <blockquote class="testimonial-text" itemprop="reviewBody" data-i18n="testimonials.testimonial1.text">
+                                "Gracias a Refactorii conseguí mi primer trabajo como desarrollador frontend. 
+                                Los proyectos de la ruta de React me ayudaron muchísimo en las entrevistas técnicas."
+                            </blockquote>
+                        </div>
+                        <div class="testimonial-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+                            <div class="author-avatar">
+                                <i class="fas fa-user" aria-hidden="true"></i>
+                            </div>
+                            <div class="author-info">
+                                <cite class="author-name" itemprop="name" data-i18n="testimonials.testimonial1.author">
+                                    María González
+                                </cite>
+                                <span class="author-role" data-i18n="testimonials.testimonial1.role">
+                                    Frontend Developer en TechCorp
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card" itemscope itemtype="https://schema.org/Review">
+                        <div itemprop="itemReviewed" itemscope itemtype="https://schema.org/Course">
+                            <meta itemprop="name" content="Ruta de Aprendizaje Python Personalizada">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                            </div>
+                            <blockquote class="testimonial-text" itemprop="reviewBody" data-i18n="testimonials.testimonial2.text">
+                                "La ruta de Python me abrió las puertas al mundo del data science. 
+                                La metodología con IA es excelente y el tutor responde todas las dudas rápidamente."
+                            </blockquote>
+                        </div>
+                        <div class="testimonial-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+                            <div class="author-avatar">
+                                <i class="fas fa-user" aria-hidden="true"></i>
+                            </div>
+                            <div class="author-info">
+                                <cite class="author-name" itemprop="name" data-i18n="testimonials.testimonial2.author">
+                                    Carlos Ruiz
+                                </cite>
+                                <span class="author-role" data-i18n="testimonials.testimonial2.role">
+                                    Data Scientist en Analytics Plus
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card" itemscope itemtype="https://schema.org/Review">
+                        <div itemprop="itemReviewed" itemscope itemtype="https://schema.org/Course">
+                            <meta itemprop="name" content="Ruta de Aprendizaje JavaScript Personalizada">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                            </div>
+                            <blockquote class="testimonial-text" itemprop="reviewBody" data-i18n="testimonials.testimonial3.text">
+                                "Como desarrollador autodidacta, Refactorii me ayudó a estructurar mis conocimientos 
+                                y llenar los vacíos que tenía. Ahora trabajo como fullstack developer."
+                            </blockquote>
+                        </div>
+                        <div class="testimonial-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+                            <div class="author-avatar">
+                                <i class="fas fa-user" aria-hidden="true"></i>
+                            </div>
+                            <div class="author-info">
+                                <cite class="author-name" itemprop="name" data-i18n="testimonials.testimonial3.author">
+                                    Ana Martín
+                                </cite>
+                                <span class="author-role" data-i18n="testimonials.testimonial3.role">
+                                    Full Stack Developer Freelance
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section> -- >
+
+        <!-- Contact Section -- >
+        <section id="contact" class="contact-section" role="region" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h2 id="contact-heading" class="section-title" data-i18n="contact.title">
+                            ¿Listo para Comenzar tu Carrera en Programación?
+                        </h2>
+                        <p class="contact-description" data-i18n="contact.description">
+                            Únete a miles de estudiantes que ya están transformando sus carreras. 
+                            Comienza hoy mismo y da el primer paso hacia tu futuro como desarrollador.
+                        </p>
+                        
+                        <div class="contact-features">
+                            <div class="contact-feature">
+                                <i class="fas fa-clock" aria-hidden="true"></i>
+                                <span data-i18n="contact.features.support">Soporte 24/7</span>
+                            </div>
+                            <div class="contact-feature">
+                                <i class="fas fa-undo" aria-hidden="true"></i>
+                                <span data-i18n="contact.features.guarantee">Garantía de 30 días</span>
+                            </div>
+                            <div class="contact-feature">
+                                <i class="fas fa-infinity" aria-hidden="true"></i>
+                                <span data-i18n="contact.features.access">Acceso de por vida</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-cta">
+                        <a href="/registro" class="btn btn-primary btn-large" data-i18n="contact.cta">
+                            Comenzar Ahora
+                        </a>
+                        <p class="cta-note" data-i18n="contact.cta_note">
+                            Sin compromisos. Cancela cuando quieras.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -- >
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <a href="/" class="footer-logo" aria-label="Refactorii - Inicio">
+                            <span class="logo-symbol">&lt;/&gt;</span>
+                            <span class="logo-pi">π</span>
+                            <span data-i18n="nav.brand">Refactorii</span>
+                        </a>
+                        <p class="footer-description" data-i18n="footer.description">
+                            La primera plataforma de rutas de aprendizaje personalizadas con IA para programadores.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title" data-i18n="footer.technologies.title">Tecnologías</h3>
+                    <ul class="footer-links">
+                        <li><a href="#technologies" data-i18n="footer.technologies.javascript">JavaScript</a></li>
+                        <li><a href="#technologies" data-i18n="footer.technologies.python">Python</a></li>
+                        <li><a href="#technologies" data-i18n="footer.technologies.react">React</a></li>
+                        <li><a href="#technologies" data-i18n="footer.technologies.nodejs">Node.js</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title" data-i18n="footer.company.title">Empresa</h3>
+                    <ul class="footer-links">
+                        <li><a href="/nosotros" data-i18n="footer.company.about">Nosotros</a></li>
+                        <li><a href="/instructores" data-i18n="footer.company.instructors">Instructores</a></li>
+                        <li><a href="/blog" data-i18n="footer.company.blog">Blog</a></li>
+                        <li><a href="/carreras" data-i18n="footer.company.careers">Carreras</a></li>
+                    </ul>
+                </div>
+                
+                <!--<div class="footer-section">
+                    <h3 class="footer-title" data-i18n="footer.support.title">Soporte</h3>
+                    <ul class="footer-links">
+                        <li><a href="/ayuda" data-i18n="footer.support.help">Centro de Ayuda</a></li>
+                        <li><a href="/contacto" data-i18n="footer.support.contact">Contacto</a></li>
+                        <li><a href="/politica-privacidad" data-i18n="footer.support.privacy">Privacidad</a></li>
+                        <li><a href="/terminos" data-i18n="footer.support.terms">Términos</a></li>
+                    </ul>
+                </div> -- >
+                
+                <div class="footer-section">
+                    <h3 class="footer-title" data-i18n="footer.social.title">Síguenos</h3>
+                    <div class="social-links">
+                        <a href="https://facebook.com/codelearn" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://twitter.com/codelearn" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://linkedin.com/company/codelearn" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://youtube.com/codelearn" class="social-link" aria-label="YouTube">
+                            <i class="fab fa-youtube" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright" data-i18n="footer.copyright">
+                    © 2025 CodeLearn. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+    -->
+
+
+    <a class="wa-float" href="https://wa.me/573180984087" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp al 318 098 4087" title="WhatsApp">
+        <i class="fa-brands fa-whatsapp wa-float__icon" aria-hidden="true"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/i18next@23.4.6/i18next.min.js"></script>
+    <script src="scripts/i18n.js"></script>
+    <script src="scripts/auth.js"></script>
+    <script src="scripts/main.js"></script>
+    <script>
+        (function initP2lHeroSlider() {
+            const slider = document.getElementById('p2l-hero-heading');
+            if (!slider) return;
+
+            const viewport = slider.querySelector('.p2l-hero-slider__viewport');
+            const track = slider.querySelector('.p2l-hero-slider__track');
+            const dotsWrap = slider.querySelector('.p2l-hero-slider__dots');
+            const prevBtn = slider.querySelector('.p2l-hero-slider__btn--prev');
+            const nextBtn = slider.querySelector('.p2l-hero-slider__btn--next');
+            if (!viewport || !track || !dotsWrap) return;
+
+            const slides = Array.from(track.querySelectorAll('.p2l-hero-slide'));
+            if (!slides.length) return;
+
+            let activeIndex = 0;
+            let autoTimer = null;
+            const AUTO_MS = 3000;
+            let resumeTimer = null;
+
+            slides.forEach(function (_, index) {
+                const dot = document.createElement('button');
+                dot.type = 'button';
+                dot.className = 'p2l-hero-slider__dot' + (index === 0 ? ' is-active' : '');
+                dot.setAttribute('aria-label', 'Ir a diapositiva ' + (index + 1));
+                dot.addEventListener('click', function () {
+                    goTo(index);
+                    bumpAuto();
+                });
+                dotsWrap.appendChild(dot);
+            });
+
+            const dots = Array.from(dotsWrap.querySelectorAll('.p2l-hero-slider__dot'));
+
+            function goTo(index, behavior) {
+                activeIndex = (index + slides.length) % slides.length;
+                viewport.scrollTo({
+                    left: slides[activeIndex].offsetLeft,
+                    behavior: behavior || 'smooth'
+                });
+                dots.forEach(function (dot, i) {
+                    dot.classList.toggle('is-active', i === activeIndex);
+                });
+                slides.forEach(function (slide, i) {
+                    slide.setAttribute('aria-hidden', i === activeIndex ? 'false' : 'true');
+                });
+            }
+
+            function stopAuto() {
+                if (autoTimer) {
+                    clearInterval(autoTimer);
+                    autoTimer = null;
+                }
+                if (resumeTimer) {
+                    clearTimeout(resumeTimer);
+                    resumeTimer = null;
+                }
+            }
+
+            function startAuto() {
+                stopAuto();
+                if (slides.length < 2) return;
+                autoTimer = setInterval(function () {
+                    goTo(activeIndex + 1);
+                }, AUTO_MS);
+            }
+
+            function bumpAuto() {
+                stopAuto();
+                resumeTimer = setTimeout(startAuto, AUTO_MS);
+            }
+
+            viewport.addEventListener('scroll', function () {
+                const width = viewport.clientWidth || 1;
+                const nextIndex = Math.round(viewport.scrollLeft / width);
+                if (nextIndex !== activeIndex && nextIndex >= 0 && nextIndex < slides.length) {
+                    activeIndex = nextIndex;
+                    dots.forEach(function (dot, i) {
+                        dot.classList.toggle('is-active', i === activeIndex);
+                    });
+                }
+            }, { passive: true });
+
+            if (prevBtn) prevBtn.addEventListener('click', function () {
+                goTo(activeIndex - 1);
+                bumpAuto();
+            });
+            if (nextBtn) nextBtn.addEventListener('click', function () {
+                goTo(activeIndex + 1);
+                bumpAuto();
+            });
+
+            viewport.addEventListener('pointerdown', bumpAuto, { passive: true });
+            viewport.addEventListener('touchstart', bumpAuto, { passive: true });
+            slider.addEventListener('mouseenter', stopAuto);
+            slider.addEventListener('mouseleave', startAuto);
+            slider.addEventListener('focusin', stopAuto);
+            slider.addEventListener('focusout', function (e) {
+                if (!slider.contains(e.relatedTarget)) startAuto();
+            });
+
+            window.addEventListener('resize', function () {
+                goTo(activeIndex, 'auto');
+            });
+
+            document.addEventListener('visibilitychange', function () {
+                if (document.hidden) stopAuto();
+                else startAuto();
+            });
+
+            goTo(0, 'auto');
+            startAuto();
+        })();
+    </script>
+    <script>
+        (function () {
+            var STORAGE_KEY = 'refactorii_brand_intro_seen_v1';
+            var DESKTOP_SRC = 'assets/intros/economia_de_agentes_cine.mp4';
+            var MOBILE_SRC = 'assets/intros/economia_de_agentes_vertical.mp4';
+            var MOBILE_MQ = window.matchMedia('(max-width: 768px)');
+
+            var overlay = document.getElementById('brand-intro');
+            var video = document.getElementById('brand-intro-video');
+            var skipBtn = document.getElementById('brand-intro-skip');
+            var unmuteBtn = document.getElementById('brand-intro-unmute');
+            if (!overlay || !video) return;
+
+            function finishIntro() {
+                try {
+                    sessionStorage.setItem(STORAGE_KEY, '1');
+                } catch (_) {}
+                overlay.classList.add('is-done');
+                document.body.classList.remove('has-brand-intro');
+                try {
+                    video.pause();
+                    video.removeAttribute('src');
+                    video.load();
+                } catch (_) {}
+                setTimeout(function () {
+                    if (overlay.parentNode) overlay.parentNode.removeChild(overlay);
+                }, 600);
+            }
+
+            try {
+                if (sessionStorage.getItem(STORAGE_KEY) === '1') {
+                    finishIntro();
+                    return;
+                }
+            } catch (_) {}
+
+            function pickSrc() {
+                return MOBILE_MQ.matches ? MOBILE_SRC : DESKTOP_SRC;
+            }
+
+            function loadAndPlay() {
+                var src = pickSrc();
+                if (video.getAttribute('data-src') === src && video.src) return;
+                video.setAttribute('data-src', src);
+                video.src = src;
+                video.muted = true;
+                video.playsInline = true;
+                var playPromise = video.play();
+                if (playPromise && typeof playPromise.then === 'function') {
+                    playPromise
+                        .then(function () {
+                            // Autoplay silenciado OK; ofrecer activar sonido
+                            if (unmuteBtn) unmuteBtn.hidden = false;
+                        })
+                        .catch(function () {
+                            if (unmuteBtn) {
+                                unmuteBtn.hidden = false;
+                                unmuteBtn.textContent = 'Reproducir';
+                            }
+                        });
+                }
+            }
+
+            video.addEventListener('ended', finishIntro);
+            if (skipBtn) skipBtn.addEventListener('click', finishIntro);
+            if (unmuteBtn) {
+                unmuteBtn.addEventListener('click', function () {
+                    video.muted = false;
+                    var p = video.play();
+                    if (p && p.catch) p.catch(function () {});
+                    unmuteBtn.hidden = true;
+                });
+            }
+
+            // Si el usuario rota el dispositivo a mitad de intro, no reiniciamos el video
+            // (solo elegimos fuente al inicio).
+            loadAndPlay();
+        })();
+    </script>
+</body>
+</html>
