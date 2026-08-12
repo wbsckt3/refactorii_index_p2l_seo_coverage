@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wbsckt3.github.io/refactorii_index_p2l_seo_coverage/sitemap.xml
